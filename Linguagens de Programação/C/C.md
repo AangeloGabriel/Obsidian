@@ -5,6 +5,7 @@ C é uma linguagem de baixo nível, isso significa que ela se aproxima mais da l
 
 # Sumário de links:
 [[Primeiro codigo em C]]
+[[Variaveis em C]]
 [[Execucao e compilacao]]
 [[Problemas e Solucoes]]
 

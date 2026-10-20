@@ -12,7 +12,7 @@ include → Diretiva
 ```
 Utilizando essa instrução para o pré processador, o pré processador interpreta/processa essa diretiva e realiza a operação correspondente.
 
-Após a diretiva temos o [[Argumento de diretiva]], que pode ser entendido como o complemento daquela instrução ao pré processador.
+Após a diretiva temos o Argumento de diretiva, que pode ser entendido como o complemento daquela instrução ao pré processador.
 # Lista de diretivas
 
 Uma pequena lista de diretivas, pelo menos as mais comuns de serem usadas:
