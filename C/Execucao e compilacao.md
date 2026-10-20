@@ -9,3 +9,8 @@ São eles:
 GCC - Normalmente introdutório, muito utilizado em universidades para aprendizado;
 Clang - Um pouco mais velho, aparentemente tem mais mensagens de erros que ajudam a entender melhor o problema;
 MSVC - Aparentemente tem mais compatibilidade com o Windows e o vscode;
+
+# Execução do código
+
+Para executar um código em C é necessário ter o compilador instalado em sua máquina e devidamente configurado com o caminho PATH padrão do Windows, diferente do Python, c precisa compilar antes de executar devidamente o código.
+
