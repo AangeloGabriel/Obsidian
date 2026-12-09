@@ -1,0 +1,1 @@
+Preciso criar uma api para o protheus, pode usar o GAMA_ROS

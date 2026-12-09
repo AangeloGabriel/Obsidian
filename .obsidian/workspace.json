@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Trabaio/Importação de CTEs - Logística.md",
+                "file": "Trabaio/API.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Importação de CTEs - Logística"
+              "title": "API"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Trabaio/Importação de CTEs - Logística.md",
+                "file": "Trabaio/API.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Trabaio/Importação de CTEs - Logística.md",
+                "file": "Trabaio/API.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Trabaio/Importação de CTEs - Logística.md",
+                "file": "Trabaio/API.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,6 +193,7 @@
   "active": "1ca8679cf9ba2f40",
   "lastOpenFiles": [
     "Trabaio/API - Telecontrol - Configuração de retorno.md",
+    "Trabaio/API.md",
     "Trabaio/Importação de CTEs - Logística.md",
     "Trabaio/Prompt para Codex.md",
     "Bem-vindo.md",
