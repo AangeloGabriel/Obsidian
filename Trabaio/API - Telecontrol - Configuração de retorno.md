@@ -208,7 +208,7 @@ Todas as informações podem ser obtidas dentro da SF2010
     ]
 ```
 
-Todos os itens podem ser encontrados na SD2010 com exceção de "pedidoItem" e "pedido" pois "pedidoItem" é o id de item de pedido que fica dentro da telecontrol e "pedido" é o id do pedido da telecontrol que sempre vai ser o 
+Todos os itens podem ser encontrados na SD2010 com exceção de "pedidoItem" e "pedido" pois "pedidoItem" é o id de item de pedido que fica dentro da telecontrol e "pedido" é o id do pedido da telecontrol que sempre vai ser o C5_PEDCLI (porem sem os 2 caracteres iniciais já que no protheus os pedidos vem sempre com ou PV ou OS quando vem da telecontrol)
 # Query com a nota escolhida para replicação
 ```
 SELECT C5_NOTA,C5_PEDCLI, * FROM SC5010 
