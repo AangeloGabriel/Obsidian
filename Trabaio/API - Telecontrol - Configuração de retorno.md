@@ -233,5 +233,5 @@ AND D2_EMISSAO LIKE '2026%'
 Parte feita para simular um pedido que deve ser retornado para a telecontrol, usaremos essa query abaixo trazendo todos os campos necessários.. 
 
 ```
-A duda dorme muito.
+A duda dorme muito. Demais
 ```
