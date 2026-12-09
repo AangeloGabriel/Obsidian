@@ -1,3 +1,5 @@
+
+## Corpo que deve ser enviado para telecontrol
 ```
 curl --location 'https://api2.telecontrol.com.br/posvenda-faturamento/faturamentos' \
 --header 'Content-Type: application/json' \
@@ -206,6 +208,7 @@ Todas as informações podem ser obtidas dentro da SF2010
     ]
 ```
 
+Todos os itens podem ser encontrados na SD2010 com exceção de "pedidoItem" e "pedido" pois "pedidoItem" é o id de item de pedido que fica dentro da telecontrol e "pedido" é o id do pedido da telecontrol que sempre vai ser o 
 # Query com a nota escolhida para replicação
 ```
 SELECT C5_NOTA,C5_PEDCLI, * FROM SC5010 
@@ -244,7 +247,6 @@ MV_ROSKEY - chave de segurança
 MV_ROSAPI - link de faturamento
 
 * Função teste de conexão com a API
-
 
 * Select do banco
 
