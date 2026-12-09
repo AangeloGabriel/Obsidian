@@ -239,5 +239,13 @@ Parte feita para simular um pedido que deve ser retornado para a telecontrol, us
 # Código:
 
 
+MV_ROSENV - nome da env
+MV_ROSKEY - chave de segurança
+MV_ROSAPI - link de faturamento
+
+* Função teste de conexão com a API
+
+
+* Select do banco
 
 
