@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Trabaio/Prompt para Codex.md",
+                "file": "Trabaio/Importação de CTEs - Logística.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Prompt para Codex"
+              "title": "Importação de CTEs - Logística"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Trabaio/Prompt para Codex.md",
+                "file": "Trabaio/Importação de CTEs - Logística.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Trabaio/Prompt para Codex.md",
+                "file": "Trabaio/Importação de CTEs - Logística.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Trabaio/Prompt para Codex.md",
+                "file": "Trabaio/Importação de CTEs - Logística.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,6 +193,7 @@
   "active": "1ca8679cf9ba2f40",
   "lastOpenFiles": [
     "Trabaio/API - Telecontrol - Configuração de retorno.md",
+    "Trabaio/Importação de CTEs - Logística.md",
     "Trabaio/Prompt para Codex.md",
     "Bem-vindo.md",
     "Imagens/Pasted image 20261208172813.png",
