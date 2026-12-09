@@ -235,3 +235,9 @@ Parte feita para simular um pedido que deve ser retornado para a telecontrol, us
 ```
 
 ```
+
+# Código:
+
+* Função de teste de conexão
+* Função para query do banco
+* 
