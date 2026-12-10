@@ -4,5 +4,8 @@ Aprovar pedido shirlene (mandar contas a pagar)
 
 Mandar notas de corte para Marcela (Contas a Receber)
 
-Pedido Luciana
+
+
+
+# Fluxo da GAMA
 
