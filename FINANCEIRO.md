@@ -1,4 +1,10 @@
-NF SP 000388923 - NF AM 000189866 000189867 000189868
+NF SP 
+000388923
+
+NF AM 
+000189866 
+000189867 
+000189868
 
 Aprovar pedido shirlene (mandar contas a pagar)
 
