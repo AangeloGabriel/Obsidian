@@ -9,5 +9,6 @@ NF AM
 
 Lista de Itens a ser feito:
 * Aprovar pedido shirlene (mandar contas a pagar)
-* Mandar notas de corte para Marcela (Contas a Receber)
+* Mandar notas de corte para Marcela (Contas a Receber) -- 
 * Explicar fluxo Gama;
+* Chamados Signum
