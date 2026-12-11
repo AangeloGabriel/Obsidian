@@ -6,8 +6,8 @@ NF AM
 000189867 
 000189868
 
-Aprovar pedido shirlene (mandar contas a pagar)
 
-Mandar notas de corte para Marcela (Contas a Receber)
-
+Lista de Itens a ser feito:
+* Aprovar pedido shirlene (mandar contas a pagar)
+* Mandar notas de corte para Marcela (Contas a Receber)
 * Explicar fluxo Gama;
